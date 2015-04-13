@@ -6,4 +6,4 @@ http://geoport.whoi.edu/thredds/fileServer/usgs/vault0/models/tides/vdatum_gulf_
 
 Then just edit `tri_tide_movie.m` to specify the location of the netcdf file, your start/stop time, region of interest, and other parameters. 
 
-I've had lots of problems with Matlab's VideoWriter, so that code is commented out in favor of my simpler `anim_write` function which simply writes 'png` images of each frame to a specified directory and then uses `videomach` (commercial windows software) to convert these images to the `FLC` animation format.  If you don't have `videomach`, the `anim_make` function at the end will fail, but you will still have the images of each frame. 
+I've had lots of problems with Matlab's VideoWriter, so that code is commented out in favor of my simpler `anim_write` function which simply writes `png` images of each frame to a specified directory and then uses `videomach` (commercial windows software) to convert these images to the `FLC` animation format.  If you don't have `videomach`, the `anim_make` function at the end will fail, but you will still have the images of each frame. 
