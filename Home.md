@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/rsignell-usgs/tri_tide_movie/master/images/woods_hole0009.png)This program plots predicted tidal vectors based on harmonic constituents from a triangular mesh model.
 To run this program you first need to install the requirements:
 * Matlab toolbox [t_tide v1.3beta](http://www.eos.ubc.ca/~rich/t_tide/t_tide_v1.3beta.zip)
 * Matlab toolbox [RPSstuff](https://github.com/rsignell-usgs/RPSstuff/archive/master.zip)
