@@ -1,6 +1,7 @@
 This program plots predicted tidal vectors based on harmonic constituents from a triangular mesh model. Here's an example:![](https://raw.githubusercontent.com/rsignell-usgs/tri_tide_movie/master/images/woods_hole0009.png)
 
-To run this program you first need to install the requirements:
+To run this program install:
+* Matlab toolbox [tri_tide_movie](https://github.com/rsignell-usgs/tri_tide_movie/archive/master.zip)
 * Matlab toolbox [t_tide v1.3beta](http://www.eos.ubc.ca/~rich/t_tide/t_tide_v1.3beta.zip)
 * Matlab toolbox [RPSstuff](https://github.com/rsignell-usgs/RPSstuff/archive/master.zip)
 * NetCDF file with tidal harmonics [ADCIRC VDATUM Gulf of Maine](
